@@ -206,3 +206,10 @@ Check `logs/service.log`, `logs/supervisor.log`, `logs/routing.log`,
 This project isn't affiliated with the Amnezia VPN team. It just builds
 and wires together their open-source `amneziawg-tools` and `amneziawg-go`
 components into a standalone Magisk module.
+
+## ⭐ Star this project!
+
+If you like it, hit that star button — it means the world! 🌟
+
+## For donations
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/V7V61YY60F)
